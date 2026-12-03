@@ -217,7 +217,7 @@ is listed instead of its branch commits, and rebase merges may produce multiple 
    These instructions describe maintainer actions; local checks do not commit or publish.
 
 CI runs all checks and the package smoke test on Node 22.19.0 and Node 24. It uses pinned Pi
-1.6.0 development packages, not an implied matrix of all Pi versions.
+1.7.0 development packages, not an implied matrix of all Pi versions.
 
 ## First scoped npm publish only
 
