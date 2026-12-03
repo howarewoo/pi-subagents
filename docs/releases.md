@@ -17,7 +17,7 @@ The repository workflows do not publish on ordinary main-branch pushes.
   are rejected until a separate channel policy is added.
 - Delegated execution requires **stable Pi 1.5.2 or newer**, including newer stable patch,
   minor and major versions. Standard build metadata has equal precedence. **Tested host:
-  Pi 1.6.0**; allowing other stable versions at or above the minimum is not a tested compatibility guarantee.
+  Pi 1.7.0**; allowing other stable versions at or above the minimum is not a tested compatibility guarantee.
   Below-minimum, prerelease, malformed and unknown hosts fail closed at execution boundaries, not extension registration. Root status,
   stop/cleanup and diagnostics remain available if the host can load the module; arbitrary
   ancient SDK module-load compatibility is not promised. Wildcard host peer dependencies
